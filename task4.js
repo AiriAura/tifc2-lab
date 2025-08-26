@@ -1,9 +1,23 @@
 module.exports = function task4() {
+  // Task 4: add "Woof" for multiples of 7, keep FizzBuzzWoof order
 
-// Refer to Task 4 in your Instructions to complete this task
+  for (let i = 1; i <= 105; i++) {
+    let output = "";
 
-for (let i = 1; i < 106; i++) {
+    if (i % 3 === 0) {
+      output += "Fizz";
+    }
+    if (i % 5 === 0) {
+      output += "Buzz";
+    }
+    if (i % 7 === 0) {
+      output += "Woof";
+    }
 
-  };
-
+    if (output === "") {
+      console.log(i);
+    } else {
+      console.log(output);
+    }
+  }
 }

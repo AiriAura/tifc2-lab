@@ -8,7 +8,8 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "prompt-sync": "^4.2.0"
+    "prompt-sync": "^4.2.0",
+    "readline-sync": "^1.4.10"
   },
   "devDependencies": {
     "jest": "^29.7.0"
